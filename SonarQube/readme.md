@@ -38,7 +38,7 @@ maven integration
 SonarQube Scanner
 ````
 ````
-docker
+docker 
 ````
 ````
 stage view
